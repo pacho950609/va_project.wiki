@@ -48,4 +48,10 @@ El segundo modismo utilizado cuenta únicamente con el eje “x” el cual es ex
  
 La interacción utilizada para estos modismos es principalmente un onclick para el eje “x” del primer modismo el cual será el input de semana de gestación para el segundo modismo que se recalculara en tiempo real. Adicionalmente, en el segundo modismo se podrá hacer click sobre cualquier punto para ver más información del bebe. 
 
+## Insights
+
+1. Para los bebés de género masculino no existe una diferencia entre que curva utilizar para semanas de gestacion entre 34 y 41
+
+2. Para los bebés de género femenino en general se tienen resultados muy diferentes dependiendo de que curva se utiliza para determinar si tienen problemas de crecimiento o no
+
 
