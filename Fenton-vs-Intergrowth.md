@@ -22,6 +22,15 @@
 
 ![Iteración final Fenton vs Intergrowth](images/finalFenton.png)
 
+## Limpieza Datos
+
+Para la limpieza de datos se hicieron principalmente 2 cosas
+
+1. Ignorar las datos de las personas que tenían menor peso en la entrada al programa que al nacer. Esto debido a que implica que la medición del peso al nacer estuvo mal realizada
+
+2. Ignorar los datos de las personas que no tenían registrado peso al nacer o edad gestacional 
+
+
 ## What
 
 Para las tareas de comparación de la curva Fenton e Intergrowth la fundación canguro cuenta con una base de datos tipo tabla. Donde cada fila representa las características de una persona que ha ingresado en la fundación. Entre los atributos encontramos género, peso al nacer y edad gestacional.
