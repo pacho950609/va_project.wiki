@@ -5,7 +5,9 @@
 Para las tareas de comparación de la curva Fenton e Intergrowth la fundación canguro cuenta con una base de datos tipo tabla. Donde cada fila representa las características de una persona que ha ingresado en la fundación. Entre los atributos encontramos género, peso al nacer y edad gestacional.
 
 Genero -> Categorico 
+
 Peso al nacer -> Ordenado cuantitativo y secuencial
+
 Edad gestacional -> Ordenado cuantitativo y secuencial
 
 ## Why
