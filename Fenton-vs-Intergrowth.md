@@ -6,6 +6,10 @@
 
 ![Iteración 1 Fenton vs Intergrowth](images/iteracion1Fenton.png)
 
+### Final
+
+![Iteración final Fenton vs Intergrowth](images/finalFenton.png)
+
 ## What
 
 Para las tareas de comparación de la curva Fenton e Intergrowth la fundación canguro cuenta con una base de datos tipo tabla. Donde cada fila representa las características de una persona que ha ingresado en la fundación. Entre los atributos encontramos género, peso al nacer y edad gestacional.
