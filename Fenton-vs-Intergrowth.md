@@ -6,6 +6,18 @@
 
 ![Iteración 1 Fenton vs Intergrowth](images/iteracion1Fenton.png)
 
+### Resultados prueba de  usabilidad
+
+1. Al hacer la propuesta inicial se pensaba que se tenían los pesos de los bebés desde la semana 22, sin embargo, al recibir los datos y reunirse con el usuario surgió que solo se tiene el peso al nacer y el peso de la semana en que entran el programa. Por lo anterior para el modismo utilizado en la imagen 1 no hay continuidad ni relación entre las semanas, por lo tanto, no se utilizará line chart y se reemplazará por un bar chart. 
+
+2. Se desea poder distinguir la información de los bebés que son prematuros y los que no (Son considerados prematuros los que nacen antes de la semana 37). Por lo anterior se agregará un filtro al primer modismo que permite ver únicamente la información inferior a la semana 37 (prematuro) o la información a partir de la semana 37. 
+
+3. No se es claro que es cada una de las curvas utilizadas y porque se utiliza el percentil 10 en el segundo modismo. Por lo anterior, se agrega un párrafo introductorio de la definición de cada una de las curvas. Adicionalmente se añadirá la explicación de porque se utiliza el percentil 10 para determinar si una persona tiene problemas de crecimiento o no.  
+
+4. No es claro que las personas a la izquierda de la marca de percentil en el segundo modismo presentan problemas de crecimiento. Por lo anterior, se adicionará una interacción “hover” en el segundo modismo que al pararse en cualquier punto a la izquierda de la marca del percentil 10 se especificara que son personas con problemas de crecimiento, por otro lado, al pararme en cualquier punto de la derecha del percentil 10 se especificará que son personas sin problemas de crecimiento. Finalmente, al pararme en cualquier persona entre las dos marcas de percentil se especificará que son personas que tienen problema de crecimiento únicamente para una curva. 
+
+5. Se descarta la idea de utilizar peso y talla para validar si una persona tiene problemas de crecimiento por experticia del cliente. Se utilizará únicamente peso. 
+
 ### Final
 
 ![Iteración final Fenton vs Intergrowth](images/finalFenton.png)
