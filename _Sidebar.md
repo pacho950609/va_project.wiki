@@ -1,4 +1,4 @@
-* [Home](https://github.com/pacho950609/va_project/wiki)
+* [Home]()
 * [Entrevistas](https://github.com/pacho950609/va_project/wiki/Entrevistas)
 * [Trabajos]()
    * [Fenton vs Intergrowth](https://github.com/pacho950609/va_project/wiki/Fenton-vs-Intergrowth)
