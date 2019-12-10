@@ -8,7 +8,7 @@ De acuerdo a la [entrevista 1](https://github.com/pacho950609/va_project/wiki/En
 
 ## Prototipo inicial
 
-[Mock Inicial](/images/MockFinal.png)
+[Mock Inicial](images/MockFinal.png)
 
 Al llevar el mock up inicial y entender las pruebas de usabilidad, obtuvo algunas reglamentaciones prácticas que mejoraron la misma. Estas fueron: descripción de los ejes, colores de las curvas, comprensión de extremos de la gráfica y qué significaba cada una.
 
@@ -20,10 +20,23 @@ La [entrevista 2](https://github.com/pacho950609/va_project/wiki/Entrevistas) fu
 
 ## Replanteamiento
 
-[Primer Viz](/images/FirstViz.png)
+[Primer Viz](images/FirstViz.png)
 
+La primera tarea fue resuelta, donde se encontraron algunos outliers dentro de la gráfica y, como fue deductivo, la fundación Canguro podría tener mayor números de bebés prematuros en su programa, más no intuir si realmente aumentó o disminuyó. Por lo que el consejo fue utilizar una visualización de análisis más concreta: boxplot.
 
 ## Prtotipo final
+[BoxPlot](images/Boxplot.png)
+
+El prototipo final cambió, debido a que es más acertada la posición de un boxplot que permite, por medio de sus cuartiles y mediana, determinar verdaderamente si hay o no una disminución de los niños nacidos con RCIU, más cuando el cliente justifica que desde el 2009, existe un mes más de receso para la madre y la lactancia.
+
+Por otra parte, el cliente especifica su interés de conocer este impacto por el sexo del recién nacido:
+
+[](images/PorSexo.png)
+
+Nota: se eliminaron los datos nulos y un tercer valor del sexo llamado ambiguo. Este comenzó a registrarse desde el año 2016.
+
+Por ultimo, el nivel de escolaridad de los niños presentados en llas anteriores visulizaciones se desarrolló de la siguiente manera:
+
 
 ## Pasos a seguir
 
@@ -80,15 +93,28 @@ Escrito en términos de tamara, se declaró como verbo y sustantivos (abstracci�
 
 **T1.2 (Browse, Correlation)**. Buscar la cantidad de bebes con problemas de menor peso y su relación con la situación actual de la madre (educación).
 
-Para terminar esta sección, cabe resaltar que las tareas han tenido cambios según[las entrevistas](https://github.com/pacho950609/va_project/wiki/Entrevistas) y mejoras dentro de usabilidad y presentación en clase.
+Para terminar esta sección, cabe resaltar que las tareas han tenido cambios según [las entrevistas](https://github.com/pacho950609/va_project/wiki/Entrevistas) y mejoras dentro de usabilidad y presentación en clase.
 
 
 ## How
+Canal más efectivo el X, Y.
+
+Boxplot: fecha y totalidad de RCIU.
+
+Linechart: comparación entre sexo.
+
+HeatMap: Padre y madre, educación y el aumento durante los periodos en que más bebés ingresaron a la fundación Canguro.
 
 ## Insights
 
-## Otros
+1. Aunque los esfuerzos de la fundación y el avance tecnológico y de infraestructura de las principales entidades de salud, se puede observar de la tarea 1, el comportamiento de menor a mayor cantidad de niños con RCIU. Esto es demostrado gracias a la mediana que se observa en los BoxPlot, en que el año 2015 a 2018, hay un desplazamiento de la mediana hacia la parte superior. Esto quiere decir que más del 50 % de los datos se encuentran másde la mitad, traduciendo en que hay mayor cantidad de niños con RCIU.
 
-## Enlaces
+Esta afirmación contrasta a la primera hipótesis del cliente, pero también fundamenta la ley en que el estado incluyó mayor cantidad de niños prematuros en la fundación y por ende el RCIU aumentó (preguntado y argumentado por la doctora).
 
+2. Las niñas presentan un mayor índice de RCIU dentro de los últimos años, lo cual hace pertinente dar un poco más de cuidado a las niñas que están por nacer.
 
+3. Desde el ámbito familiar, la educación de los padres parece tener una fuerte determinación de RCIU en su aumento. Para la tarea a implementar, se muestra un aumento en el nivel de escolaridad secundaria, pero que ha disminuido en los que obtienen una educación de nivel superior.
+
+Esto permite concluir, a nivel muy general, que a mayor nivel educativo de las personas, hay un decremento de RCIU de forma significativa. Se resalta esta conclusión de manera muy general, debido a que se debe contrastar con otras variables como edad y situación económica.
+
+### Creado y editado por: [Gonzalo Linares Navarro](https://twitter.com/Dragonzer)
