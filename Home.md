@@ -10,9 +10,9 @@ Welcome to the va_project wiki!
 • Demo interactivo, publicado en la web (debe mantenerse disponible durante 6 meses
 despuésde terminada la clase).
 
-• Código publicado en Github (Readme standard de software libre), licencia MIT
+• Código publicado en Github (Readme standard de software libre), licencia MIT (**Ready**)
 
-• Video explicativo enfocado en los insights de approximadamente 3min.
+• Video explicativo enfocado en los insights de aproximadamente 3min.
 
 • Blog post resumiendo la caracterización del problema, el proceso seguido, las
 abstracciones, y los insights descubiertos
