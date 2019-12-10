@@ -143,24 +143,21 @@ El dataset recibido es una tabla con registros de tiempo (timestamp), lo que per
 
 ### Why
 
- #### T3 __(Compare, Correlation)__ __Comparar__ la __relación__ entre el retardo de crecimiento del bebé al momento de la entrada a Canguro y la psicometría y neurología de este al año de nacido 
+ #### T3 __(Compare, Correlation)__ __Comparar__ la __relación__ entre diferentes factores socioeconómicos de los padres y la psicometría y neurología del bebé a los 6 y 12 meses de nacido 
 
-##### T3.1  __(Identify, Features)__ __Identificar__ los __pacientes__ con deficiencias neuronlógicas y Psicométricas al finalizar el programa Canguro 
+##### T3.1  __(Identify, Features)__ __Identificar__ los __factores socioeconómicos__ que inciden en la y la psicometría y neurología del bebé a los 6 y 12 meses de nacido 
 
 ##### T3.2 __(Summarize, trends)__  __Resumir__ los pacientes con retardo de crecimiento intrauterino y extrauterino y su __tendencia_ a desarrollar deficiencias neurológicas y psicométricas al finalizar el programa Canguro 
 
 ### How
 
-* Marcas: Lineas, puntos 
+* Marcas:  puntos 
 
 * Canales: 
-  * Posición espacial (eje X): Fecha. Express 
-  * Posición espacial (eje Y): Examen neurológico. Express 
-  * Saturación: Retardo de crecimiento. Express 
-  * Interacciones:  
-    * Selección de variables: Cambiara la posición espacial en el eje Y a: 
-    * Examen psicométrico. Express 
-    * Coeficiente intelectual: Express 
-    * Filtrar: De acuerdo a la selección de variables (Tipo alimentación, escolaridad de los padres, edad de los padres) Se ocultarán o mostrarán los datos. 
-
-![Mock Inicial Tarea 3](images/Mock2Tarea3.png)
+  * Posición espacial Alineada _(eje X),(Canal de magnitud)_: Resultado del examen. Express 
+  * Hue _(Canal de identidad)_: Factor socioeconómico. Separate,order and align
+  * Reducción de Items: Filtrado de acuerdo al factor socioeconómico que seleccione el usuario.
+  * Juxtaposición de vistas: mismo encoding _(GroupPlot)_, datos diferentes _(Resultado de exámenes)_ __(SMALL MULTIPLES)__
+  * Navegación:  
+    * Selección de un punto: se muestran los puntos que comparten la misma categoría del examen. se muestran datos adicionales a través de un tooltip
+![Mock Final Tarea 3](images/Mock2Tarea3.png)
