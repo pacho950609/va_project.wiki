@@ -10,25 +10,20 @@ En la presente página se expone las principales características del proyecto, 
 
 ## Entrevista 2
 
-# Replanteamiento
+## Replanteamiento
 
-# Prtotipo final
+## Prtotipo final
 
+## What
 
+## Why
 
-# What
+## How
 
-# Why
+## Insights
 
-# How
+## Otros
 
-
-# Insights
-
-
-# Otros
-
-
-# Enlaces
+## Enlaces
 
 
