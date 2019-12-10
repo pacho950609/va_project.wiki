@@ -99,13 +99,11 @@ Para terminar esta sección, cabe resaltar que las tareas han tenido cambios seg
 
 
 ## How
-Canal más efectivo el X, Y.
+Este how fue una combinación de estrategias para mostrar la mediana que se presenta dentro de los datos y cómo el BoxPlot genera una ayuda pertinente con respecto a la distribución de los niños recién nacidos (eje Y) y el año en que se presentó (eje X). Esto permite hacer uso de los canales más efectivos, junto a la combinación de color en las marcas (puntos) y el ccolor del boxplot (tarea 1). 
 
-Boxplot: fecha y totalidad de RCIU.
+Linechart: perfecto para hacer las comparaciones y el desarrollo de la tarea 2, en que el canal X vuelve a ejercer la función de representar el tiempo, el eje Y la cantidad de RCIU, pero con la diferencia de no hacer una distribución, sino una comparación directa. Las marcas indicas las principales interelaciones de los datos y son diferenciadas por la variable categórica del sexo (un color rosado para las niñas y otro azul para los niños).
 
-Linechart: comparación entre sexo.
-
-HeatMap: Padre y madre, educación y el aumento durante los periodos en que más bebés ingresaron a la fundación Canguro.
+HeatMap: Finalmente, con el propósito de cuantificar la variables de RCIU, junto a la formación de los padres (categórica) a través del tiempo minimo y máximo de los datos (años eje Y) se utilizó un heatmap. Donde la mayor intensidad del color (hue) permite encontrar factores puntuales y distribuciones conjuntas en la educación del padre, la madre y los neonatos (tarea 3).
 
 ## Insights
 
