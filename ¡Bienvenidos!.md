@@ -1,4 +1,4 @@
-# Bienvenidos al proyecto de RCIU (restricción de crecimiento intra uterino).
+# Bienvenidos al proyecto de RCIU (Restricción de Crecimiento Intrauterino).
 
 La fundación Canguro cumple con un maravilloso objetivo de humanizar la forma en que se lleva a cabo el procedimiento de los recien nacidos de forma prematura. Dentro de estos niños, hay aquellos que nacen con retraso de crecimiento intrauterino, que a groso modo, son bebés que no se desarrollan adecuadamente dentro del vientre de la madre. Estos nacen prematuros y comienza la batalla por la supervivencia del neonato.
 
