@@ -24,7 +24,7 @@ La [entrevista 2](https://github.com/pacho950609/va_project/wiki/Entrevistas) fu
 
 La primera tarea fue resuelta, donde se encontraron algunos outliers dentro de la gráfica y, como fue deductivo, la fundación Canguro podría tener mayor números de bebés prematuros en su programa, más no intuir si realmente aumentó o disminuyó. Por lo que el consejo fue utilizar una visualización de análisis más concreta: boxplot.
 
-## Prtotipo final
+## Planteamiento final
 
 ![BoxPlot](images/Boxplot.png)
 
@@ -32,12 +32,13 @@ El prototipo final cambió, debido a que es más acertada la posición de un box
 
 Por otra parte, el cliente especifica su interés de conocer este impacto por el sexo del recién nacido:
 
-[](images/PorSexo.png)
+![](images/PorSexo.png)
 
 Nota: se eliminaron los datos nulos y un tercer valor del sexo llamado ambiguo. Este comenzó a registrarse desde el año 2016.
 
-Por ultimo, el nivel de escolaridad de los niños presentados en llas anteriores visulizaciones se desarrolló de la siguiente manera:
+Por ultimo, el nivel de escolaridad de los padres, de las visualizaciones anteriores, desarrolló de la siguiente manera:
 
+![](images/EducacionPadres.png)
 
 ## Pasos a seguir
 
@@ -49,7 +50,7 @@ Para esta tarea, conocer el comportamiento de los datos otorgados por la fundaci
 
 ## Limpieza de los datos y renombre
 
-![Clean Data](images/CleanData.JPEG)
+![Clean Data](images/CleanData.jpg)
 
 Con este primer plano de la data, se procede a eliminar columnas irrelevantes para las tareas que se plantearán a continuación.
 
